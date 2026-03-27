@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wensight-bi-skill-requirement"
+version = "0.1.0"
+description = "WenSightBI Requirement Analysis Skill"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "wensight-bi-core>=0.1.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["wensight_bi_skill_requirement"]

@@ -1,0 +1,102 @@
+#root {
+  width: 100%;
+  height: 100vh;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Ant Design 样式覆盖 */
+.ant-layout {
+  min-height: 100vh;
+}
+
+.ant-layout-sider {
+  background: #001529;
+}
+
+.ant-menu-dark .ant-menu-item-selected {
+  background-color: #1890ff !important;
+}
+
+/* 代码块样式 */
+pre {
+  background: #f6f8fa;
+  border-radius: 6px;
+  padding: 16px;
+  overflow: auto;
+}
+
+code {
+  font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 13px;
+}
+
+/* SQL编辑器样式 */
+.sql-editor {
+  height: 300px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+}
+
+/* 图表容器 */
+.chart-container {
+  width: 100%;
+  height: 400px;
+}
+
+/* 审核状态标签 */
+.status-pending {
+  color: #faad14;
+}
+
+.status-approved {
+  color: #52c41a;
+}
+
+.status-rejected {
+  color: #ff4d4f;
+}
+
+/* Agent工作流步骤 */
+.workflow-step {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  background: #fafafa;
+  transition: all 0.3s;
+}
+
+.workflow-step.active {
+  background: #e6f7ff;
+  border-left: 3px solid #1890ff;
+}
+
+.workflow-step.completed {
+  background: #f6ffed;
+  border-left: 3px solid #52c41a;
+}
+
+.workflow-step.error {
+  background: #fff2f0;
+  border-left: 3px solid #ff4d4f;
+}
